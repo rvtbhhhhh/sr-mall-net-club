@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SR Mall Net Club</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#ffffff;
+    color:#111;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    border-bottom:1px solid #eee;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+.hero{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    padding:60px 40px;
+    align-items:center;
+}
+.hero h1{
+    font-size:70px;
+    line-height:1;
+    margin:0;
+}
+.red{color:#d60000;}
+.hero p{
+    font-size:20px;
+    color:#555;
+}
+.btn{
+    background:#d60000;
+    color:white;
+    border:none;
+    padding:16px 28px;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+}
+.card-wrap{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    padding:0 40px 60px;
+}
+.card{
+    border:1px solid #eee;
+    border-radius:20px;
+    padding:24px;
+}
+.card h2{
+    color:#d60000;
+}
+.payment{
+    padding:40px;
+}
+footer{
+    background:#d60000;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+@media(max-width:768px){
+    .hero{
+        grid-template-columns:1fr;
+    }
+    .card-wrap{
+        grid-template-columns:1fr;
+    }
+    .hero h1{
+        font-size:48px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png">
+<div>
+<h2>SR Mall Net Club</h2>
+<p>Badminton • Pickleball</p>
+</div>
+</div>
+<button class="btn">Book Now</button>
+</header>
+
+<section class="hero">
+<div>
+<h1>PLAY MORE.<br><span class="red">LIVE ACTIVE.</span></h1>
+<p>Premium badminton and pickleball courts open daily from 9:00 AM to 2:00 AM.</p>
+<button class="btn">Reserve Court</button>
+</div>
+
+<div>
+<img src="logo.png" style="width:100%;max-width:500px;border-radius:20px;">
+</div>
+</section>
+
+<section class="card-wrap">
+<div class="card">
+<h2>Court A</h2>
+<p>₱250 per hour</p>
+<p>Available for badminton and pickleball.</p>
+</div>
+
+<div class="card">
+<h2>Court B</h2>
+<p>₱250 per hour</p>
+<p>Available for badminton and pickleball.</p>
+</div>
+</section>
+
+<section class="payment">
+<h2>Payment Methods</h2>
+<ul>
+<li>GCash</li>
+<li>Maya</li>
+<li>Bank Transfer</li>
+<li>Cash On Site</li>
+</ul>
+<p>Upload payment proof after reservation.</p>
+</section>
+
+<footer>
+SR Mall Net Club • SR Mall Jasaan • 9765626713
+</footer>
+
+</body>
+</html>
